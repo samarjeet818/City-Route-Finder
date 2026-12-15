@@ -2,14 +2,14 @@
 
 ## Repository Guide
 
-The source code, tests, and synopsis are kept together in this repository for easy review.
+Java source files are grouped in `src/`. The synopsis and project documentation remain at the repository root.
 
 | File | Purpose |
 | --- | --- |
-| [CityRouteFinder.java](CityRouteFinder.java) | Console menu, sample city network, input validation, and result display |
-| [Graph.java](Graph.java), [Edge.java](Edge.java) | Weighted graph and road connections |
-| [Dijkstra.java](Dijkstra.java), [RouteState.java](RouteState.java), [RouteResult.java](RouteResult.java) | Shortest-path calculation and route result |
-| [TestRoutes.java](TestRoutes.java) | Seven checks for required scenarios |
+| [src/CityRouteFinder.java](src/CityRouteFinder.java) | Console menu, sample city network, input validation, and result display |
+| [src/Graph.java](src/Graph.java), [src/Edge.java](src/Edge.java) | Weighted graph and road connections |
+| [src/Dijkstra.java](src/Dijkstra.java), [src/RouteState.java](src/RouteState.java), [src/RouteResult.java](src/RouteResult.java) | Shortest-path calculation and route result |
+| [src/TestRoutes.java](src/TestRoutes.java) | Seven checks for required scenarios |
 | [DSA_Project.pdf](DSA_Project.pdf) | Project synopsis and design |
 | [README.md](README.md) | Project details and run instructions |
 | [.gitignore](.gitignore) | Excludes compiled Java and IDE files from Git |
@@ -98,11 +98,11 @@ For Central Bus Stand to City Park, the calculated minimum route is Central Bus 
 
 ## Compile and Run
 
-Open a terminal in the project folder and run:
+Open a terminal in the project folder and compile the Java files:
 
 ```text
-javac *.java
-java CityRouteFinder
+javac src/*.java
+java -cp src CityRouteFinder
 ```
 
 Enter a source and destination using either the menu number or the complete location name. Names are matched without regard to capitalization, and surrounding spaces are ignored.
@@ -110,7 +110,7 @@ Enter a source and destination using either the menu number or the complete loca
 To run the tests:
 
 ```text
-java TestRoutes
+java -cp src TestRoutes
 ```
 
 ## Example Run
