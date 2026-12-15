@@ -1,5 +1,19 @@
 # City Route Finder
 
+## Repository Guide
+
+The source code, tests, and synopsis are kept together in this repository for easy review.
+
+| File | Purpose |
+| --- | --- |
+| [CityRouteFinder.java](CityRouteFinder.java) | Console menu, sample city network, input validation, and result display |
+| [Graph.java](Graph.java), [Edge.java](Edge.java) | Weighted graph and road connections |
+| [Dijkstra.java](Dijkstra.java), [RouteState.java](RouteState.java), [RouteResult.java](RouteResult.java) | Shortest-path calculation and route result |
+| [TestRoutes.java](TestRoutes.java) | Seven checks for required scenarios |
+| [DSA_Project.pdf](DSA_Project.pdf) | Project synopsis and design |
+| [README.md](README.md) | Project details and run instructions |
+| [.gitignore](.gitignore) | Excludes compiled Java and IDE files from Git |
+
 ## Project Information
 
 - **Student:** Samarjeet Singh
